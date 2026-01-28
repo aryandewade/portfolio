@@ -1,0 +1,19 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  @apply bg-[#020617] text-slate-200;
+}
+
+.bg-dot-pattern {
+  background-image: radial-gradient(
+    rgba(250, 255, 253, 0.15) 1px,
+    transparent 1px
+  );
+  background-size: 18px 18px;
+}
